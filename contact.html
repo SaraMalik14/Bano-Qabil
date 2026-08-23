@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Complaints & Contact - Bano Qabil | Bano Qabil</title>
+<meta name="description" content="Submit a complaint or get in touch with the Bano Qabil team. We're here to help with any issues or inquiries about our free IT training programs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a href="index.html" class="brand">
+      <img src="https://website-assests-v2.s3.us-east-1.amazonaws.com/logo.png" alt="Bano Qabil Logo" class="brand-logo">
+      <span class="brand-name">Bano Qabil</span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html" >Home</a>
+      <a href="about.html" >About</a>
+      <a href="students.html" >Students</a>
+      <a href="courses.html" >Courses</a>
+      <a href="faculty.html" >Faculty</a>
+      <a href="campuses.html" >Campuses</a>
+      <a href="news.html" >News</a>
+      <a href="careers.html" >Careers</a>
+      <a href="contact.html" class="active">Contact &amp; Complaints</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="register.html" class="btn btn-primary">Register Now</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Contact &amp; Complaints</div>
+    <p class="page-tagline">We're Here to Help</p>
+    <h1>Complaints &amp; Contact</h1>
+    <p class="hero-lead">Have a concern or question? Reach out to our support team directly, or select your city to continue with a location-specific request.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <p class="eyebrow">Which city do you belong to?</p>
+    <h2>Select your city to continue</h2>
+    <div class="city-select">
+      <div class="city-card" id="cityKarachi">
+        <h3>Karachi</h3>
+        <p>Continue with Bano Qabil Karachi support</p>
+      </div>
+      <a class="city-card" href="https://banoqabil.org/" target="_blank" rel="noopener" style="text-decoration:none; color:inherit;">
+        <h3>Other City</h3>
+        <p>Visit our national Bano Qabil portal</p>
+      </a>
+    </div>
+
+    <div class="contact-details">
+      <div class="detail-card">
+        <div class="icon">☎</div>
+        <h3>Call Us</h3>
+        <p><a href="tel:021111503504">021-111-503-504 (Ext 194)</a></p>
+      </div>
+      <div class="detail-card">
+        <div class="icon">💬</div>
+        <h3>WhatsApp</h3>
+        <p><a href="https://wa.me/923178226244">0317-8226244</a></p>
+      </div>
+      <div class="detail-card">
+        <div class="icon">✉</div>
+        <h3>Email</h3>
+        <p><a href="mailto:banoqabil.khi@alkhidmat.com">banoqabil.khi@alkhidmat.com</a></p>
+      </div>
+    </div>
+
+    <div class="contact-form-wrap" id="karachiForm">
+      <p class="eyebrow">Karachi Support</p>
+      <h2>Send us a message</h2>
+      <form class="apply-form" id="contactPageForm" novalidate style="margin-top:24px;">
+        <div>
+          <label for="ctName">Full Name</label>
+          <input type="text" id="ctName" name="name" placeholder="Your full name" required>
+        </div>
+        <div>
+          <label for="ctPhone">Phone Number</label>
+          <input type="tel" id="ctPhone" name="phone" placeholder="03XX-XXXXXXX" required>
+        </div>
+        <div class="field-full">
+          <label for="ctEmail">Email Address</label>
+          <input type="email" id="ctEmail" name="email" placeholder="you@example.com" required>
+        </div>
+        <div class="field-full">
+          <label for="ctType">Type of Request</label>
+          <select id="ctType" name="type">
+            <option>General Inquiry</option>
+            <option>Registration Support</option>
+            <option>Complaint</option>
+            <option>Refund Request</option>
+            <option>Partnership / Career</option>
+          </select>
+        </div>
+        <div class="field-full">
+          <label for="ctMessage">Message</label>
+          <textarea id="ctMessage" name="message" rows="5" placeholder="Tell us how we can help…" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg">Submit</button>
+        <p class="form-note" id="contactPageNote" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="brand brand-footer">
+        <img src="https://website-assests-v2.s3.us-east-1.amazonaws.com/logo.png" alt="Bano Qabil Logo" class="brand-logo">
+        <span class="brand-name">Bano Qabil</span>
+      </a>
+      <p>Alkhidmat Foundation Pakistan initiative — empowering Pakistan's youth with world-class IT education and training programs to build a brighter digital future.</p>
+      <p class="footer-addr">501, Quaideen Colony, Karachi, Pakistan</p>
+      <p><a href="tel:021111503504">021-111-503-504 (Ext 194)</a></p>
+      <p><a href="https://wa.me/923178226244">WhatsApp: 0317&#8209;8226244</a></p>
+      <p><a href="mailto:banoqabil.khi@alkhidmat.com">banoqabil.khi@alkhidmat.com</a></p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="courses.html">Courses</a>
+      <a href="faculty.html">Faculty</a>
+      <a href="campuses.html">Campuses</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Popular Courses</h4>
+      <a href="courses.html">Web Development</a>
+      <a href="courses.html">Mobile App Development</a>
+      <a href="courses.html">Artificial Intelligence</a>
+      <a href="courses.html">Data Science</a>
+    </div>
+
+    <div class="footer-col footer-form">
+      <h4>Ask a question</h4>
+      <form id="contactForm" novalidate>
+        <label for="fname">Name</label>
+        <input type="text" id="fname" name="name" placeholder="Your name" required>
+        <label for="femail">Email</label>
+        <input type="email" id="femail" name="email" placeholder="you@example.com" required>
+        <label for="fmsg">Message</label>
+        <textarea id="fmsg" name="message" rows="3" placeholder="How can we help?" required></textarea>
+        <button type="submit" class="btn btn-primary">Send</button>
+        <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <div class="wrap footer-bottom">
+    <p>© 2026 Bano Qabil. All rights reserved.</p>
+    <div class="footer-social">
+      <a href="https://www.facebook.com/banoqabil.pk/" aria-label="Facebook">FB</a>
+      <a href="https://twitter.com/banoqabilKHI" aria-label="Twitter">X</a>
+      <a href="https://www.linkedin.com/company/bano-qabil/" aria-label="LinkedIn">in</a>
+    </div>
+  </div>
+</footer>
+
+<button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>

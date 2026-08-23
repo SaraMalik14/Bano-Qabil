@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register | Bano Qabil</title>
+<meta name="description" content="Register for a free IT course at Bano Qabil — Alkhidmat Foundation Pakistan's initiative to empower Pakistan's youth with digital skills.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a href="index.html" class="brand">
+      <img src="https://website-assests-v2.s3.us-east-1.amazonaws.com/logo.png" alt="Bano Qabil Logo" class="brand-logo">
+      <span class="brand-name">Bano Qabil</span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html" >About</a>
+      <a href="students.html" >Students</a>
+      <a href="courses.html" >Courses</a>
+      <a href="faculty.html" >Faculty</a>
+      <a href="campuses.html" >Campuses</a>
+      <a href="news.html" >News</a>
+      <a href="careers.html" >Careers</a>
+      <a href="contact.html" >Contact &amp; Complaints</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="register.html" class="btn btn-primary">Register Now</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Register</div>
+    <p class="page-tagline">Start Your Journey</p>
+    <h1>Register for Bano Qabil</h1>
+    <p class="hero-lead">Sign up for a free IT training course and kick-start your tech career with Bano Qabil — 100% free, industry-aligned, and open to everyone.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="register-wrap">
+      <div class="register-side">
+        <div>
+          <h2>What happens next?</h2>
+          <div class="register-steps">
+            <div class="register-step">
+              <span class="register-step-num">1</span>
+              <p>We review your registration and invite you to an aptitude test.</p>
+            </div>
+            <div class="register-step">
+              <span class="register-step-num">2</span>
+              <p>Clear the test and attend a short interview with our team.</p>
+            </div>
+            <div class="register-step">
+              <span class="register-step-num">3</span>
+              <p>Confirm your seat with a refundable PKR 3,000 security deposit.</p>
+            </div>
+            <div class="register-step">
+              <span class="register-step-num">4</span>
+              <p>Pick your nearest campus and join your batch — classes start soon!</p>
+            </div>
+          </div>
+        </div>
+        <p style="font-size:0.82rem; color:#9FBCAC; margin-top:30px;">Questions? WhatsApp us at <a href="https://wa.me/923178226244" style="color:var(--gold);">0317‑8226244</a></p>
+      </div>
+
+      <div class="register-form-area">
+        <form class="apply-form" id="registerForm" novalidate>
+          <div>
+            <label for="rFullName">Full Name</label>
+            <input type="text" id="rFullName" name="fullName" placeholder="As per CNIC / B-Form" required>
+          </div>
+          <div>
+            <label for="rCnic">CNIC / B-Form Number</label>
+            <input type="text" id="rCnic" name="cnic" placeholder="XXXXX-XXXXXXX-X" required>
+          </div>
+          <div>
+            <label for="rEmail">Email Address</label>
+            <input type="email" id="rEmail" name="email" placeholder="you@example.com" required>
+          </div>
+          <div>
+            <label for="rPhone">Phone Number</label>
+            <input type="tel" id="rPhone" name="phone" placeholder="03XX-XXXXXXX" required>
+          </div>
+          <div>
+            <label for="rGender">Gender</label>
+            <select id="rGender" name="gender" required>
+              <option value="">Select</option>
+              <option>Female</option>
+              <option>Male</option>
+              <option>Prefer not to say</option>
+            </select>
+          </div>
+          <div>
+            <label for="rEducation">Highest Qualification</label>
+            <select id="rEducation" name="education" required>
+              <option value="">Select</option>
+              <option>Matric</option>
+              <option>Intermediate</option>
+              <option>Bachelor's</option>
+              <option>Master's</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field-full">
+            <label for="rCourse">Course of Interest</label>
+            <select id="rCourse" name="course" required>
+              <option value="">Select a course</option>
+              <option>Frontend Web Development</option>
+              <option>Backend Development with Node.js</option>
+              <option>Mobile Application Development with Flutter</option>
+              <option>Cyber Security Essentials</option>
+              <option>Data Analytics &amp; Business Intelligence</option>
+              <option>UI/UX Design with Figma</option>
+              <option>Digital Marketing</option>
+              <option>Graphic Designing</option>
+              <option>E-Commerce Development Mastery</option>
+              <option>Generative AI</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field-full">
+            <label for="rCampus">Preferred Campus / Area</label>
+            <input type="text" id="rCampus" name="campus" placeholder="e.g. Gulshan-e-Iqbal, North Karachi…">
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg">Submit Registration</button>
+          <p class="form-note" id="registerNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="brand brand-footer">
+        <img src="https://website-assests-v2.s3.us-east-1.amazonaws.com/logo.png" alt="Bano Qabil Logo" class="brand-logo">
+        <span class="brand-name">Bano Qabil</span>
+      </a>
+      <p>Alkhidmat Foundation Pakistan initiative — empowering Pakistan's youth with world-class IT education and training programs to build a brighter digital future.</p>
+      <p class="footer-addr">501, Quaideen Colony, Karachi, Pakistan</p>
+      <p><a href="tel:021111503504">021-111-503-504 (Ext 194)</a></p>
+      <p><a href="https://wa.me/923178226244">WhatsApp: 0317&#8209;8226244</a></p>
+      <p><a href="mailto:banoqabil.khi@alkhidmat.com">banoqabil.khi@alkhidmat.com</a></p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="courses.html">Courses</a>
+      <a href="faculty.html">Faculty</a>
+      <a href="campuses.html">Campuses</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Popular Courses</h4>
+      <a href="courses.html">Web Development</a>
+      <a href="courses.html">Mobile App Development</a>
+      <a href="courses.html">Artificial Intelligence</a>
+      <a href="courses.html">Data Science</a>
+    </div>
+
+    <div class="footer-col footer-form">
+      <h4>Ask a question</h4>
+      <form id="contactForm" novalidate>
+        <label for="fname">Name</label>
+        <input type="text" id="fname" name="name" placeholder="Your name" required>
+        <label for="femail">Email</label>
+        <input type="email" id="femail" name="email" placeholder="you@example.com" required>
+        <label for="fmsg">Message</label>
+        <textarea id="fmsg" name="message" rows="3" placeholder="How can we help?" required></textarea>
+        <button type="submit" class="btn btn-primary">Send</button>
+        <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <div class="wrap footer-bottom">
+    <p>© 2026 Bano Qabil. All rights reserved.</p>
+    <div class="footer-social">
+      <a href="https://www.facebook.com/banoqabil.pk/" aria-label="Facebook">FB</a>
+      <a href="https://twitter.com/banoqabilKHI" aria-label="Twitter">X</a>
+      <a href="https://www.linkedin.com/company/bano-qabil/" aria-label="LinkedIn">in</a>
+    </div>
+  </div>
+</footer>
+
+<button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
